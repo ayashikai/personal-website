@@ -24,7 +24,14 @@ const projects = [
     description:
       'This portfolio itself: a responsive React application focused on clean design, accessibility and a simple developer experience.',
     tags: ['React', 'JavaScript', 'CSS'],
-    link: 'https://github.com/devayzo',
+    link: 'https://github.com/devayzo/personal-website',
+  },
+  {
+    title: 'To-do List',
+    description:
+      'A reactive to-do list, with task management, filter and search engine modules.',
+    tags: ['React', 'JavaScript', 'CSS'],
+    link: 'https://github.com/devayzo/to-do-list',
   },
   {
     title: 'Next Project',
