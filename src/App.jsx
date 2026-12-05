@@ -34,6 +34,13 @@ const projects = [
     link: 'https://github.com/devayzo/to-do-list',
   },
   {
+    title: 'Aequitas',
+    description:
+      "A Discord bot that analyses roleplaying actions and provides an unbiased suggestion about the outcome of an scene, based on an AI model. It was created for a roleplaying community that I participate in.",
+    tags: ['Javascript', 'Discord.js', 'OpenAI API'],
+    link: 'https://github.com/devayzo/aequitas',
+  },
+  {
     title: 'Next Project',
     description:
       'Always working on something new. This card will probably be updated later with a new, fresh project.',
