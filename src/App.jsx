@@ -45,7 +45,7 @@ const projects = [
     description:
       'Always working on something new. This card will probably be updated later with a new, fresh project.',
     tags: ['Coming soon'],
-    link: 'https://github.com/devayzo',
+    link: 'https://github.com/ayashikai',
   },
 ]
 
@@ -70,7 +70,7 @@ function App() {
       <header className={`site-header ${scrolled ? 'is-scrolled' : ''}`}>
         <a className="brand" href="#home" onClick={closeMenu} aria-label="Go to home">
           <span className="brand-mark">&lt;/&gt;</span>
-          <span>devayzo</span>
+          <span>ayashikai</span>
         </a>
 
         <button
@@ -115,7 +115,7 @@ function App() {
               </a>
               <a
                 className="button button-secondary"
-                href="https://github.com/devayzo"
+                href="https://github.com/ayashikai"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -135,7 +135,7 @@ function App() {
               <span />
               <span />
               <span />
-              <p>devayzo@portfolio:~</p>
+              <p>ayashikai@portfolio:~</p>
             </div>
 
             <div className="terminal-body">
@@ -267,7 +267,7 @@ function App() {
             </a>
             <a
               className="button button-secondary"
-              href="https://github.com/devayzo"
+              href="https://github.com/ayashikai"
               target="_blank"
               rel="noreferrer"
             >
