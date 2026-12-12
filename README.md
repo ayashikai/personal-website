@@ -2,7 +2,7 @@
 
 Projeto de desenvolvimento de um portfólio pessoal, criado com o objetivo de apresentar projetos, habilidades e conhecimentos na área de desenvolvimento de software. A aplicação foi desenvolvida utilizando React, JavaScript e CSS, com Vite como ferramenta de desenvolvimento e build.
 
-🌐 **Acesse o portfólio:** [devayzo.vercel.app](https://devayzo.vercel.app)
+🌐 **Acesse o portfólio:** [ayashikai.vercel.app](https://devayzo.vercel.app)
 
 ## 🚀 Tecnologias utilizadas
 
@@ -84,7 +84,7 @@ npm run preview
 
 O projeto está publicado na Vercel, permitindo o acesso ao portfólio diretamente pelo navegador.
 
-🔗 **Portfólio online:** [devayzo.vercel.app](https://devayzo.vercel.app)
+🔗 **Portfólio online:** [ayashikai.vercel.app](https://devayzo.vercel.app)
 
 ## 🎯 Finalidade do projeto
 
@@ -95,6 +95,6 @@ A aplicação funciona como um espaço para reunir trabalhos, demonstrar conheci
 ## 👨‍💻 Autor
 
 * **Nome:** André Yuri Shinya
-* **GitHub:** [@devayzo](https://github.com/devayzo)
-* **Portfólio:** [devayzo.vercel.app](https://devayzo.vercel.app)
+* **GitHub:** [@ayashikai](https://github.com/ayashikai)
+* **Portfólio:** [ayashikai.vercel.app](https://ayashikai.vercel.app)
 * **Curso:** Tecnologia em Análise e Desenvolvimento de Sistemas (TADS)
